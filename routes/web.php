@@ -18,7 +18,7 @@ Route::get('/mahasiswa', function () {
 });
 
 Route::get('/profile', function () {
-    $nama = 'Muhammad Richie Hadiansah';
+    $nama = 'Idham Tiofandy Hasibuan';
     return 'Ini adalah halaman <b>profile</b>, nama saya adalah ' . $nama;
     // return view('profile', compact('nama'));
     return view('profile')->with('nama', $nama);
