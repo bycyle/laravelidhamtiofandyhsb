@@ -9,5 +9,11 @@
 <body>
     <h1>Halaman Profile</h1>
     <p>Nama saya adalah {{ $nama; }}</p>
+    <ul>
+        <li><a href="/index"></a>home</li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/mahasiswa">mahasiswa</a></li>
+        <li><a href="/">profile</a></li>
+    </ul>
 </body>
 </html>

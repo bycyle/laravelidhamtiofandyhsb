@@ -8,5 +8,11 @@
 </head>
 <body>
     <h1>Ini halaman About</h1>
+    <ul>
+        <li><a href="/index"></a>home</li>
+        <li><a href="/">About</a></li>
+        <li><a href="/mahasiswa">mahasiswa</a></li>
+        <li><a href="/profile">profile</a></li>
+    </ul>
 </body>
 </html>
