@@ -33,7 +33,6 @@
             padding: 15px 20px;
             border-bottom: 1px solid #e9ecef;
         }
-        /* Style untuk header section */
         .header-section {
             background-color: #f8f9fa;
             padding: 20px 0;
@@ -52,13 +51,32 @@
         </div>
     </nav>
 
-    <!-- Header Section dengan background sama seperti navbar -->
     <div class="header-section">
         <div class="container">
             <h1>Halaman Home</h1>
         </div>
     </div>
-    
+
+    <!-- Offcanvas Sidebar -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasSidebar" aria-labelledby="offcanvasSidebarLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasSidebarLabel">UTS Laravel</h5>
+            <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <ul class="sidebar-nav">
+                <li><a href="/">Home</a></li>
+                <li><a href="/produk">Produk</a></li>
+            </ul>
+            <div class="search-section">
+                <form class="d-flex">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
     <!-- Content -->
     <div class="container mt-4">
         <!-- Konten lainnya -->
