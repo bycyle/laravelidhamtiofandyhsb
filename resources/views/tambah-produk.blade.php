@@ -87,6 +87,15 @@
                             <label for="jenis" class="form-label">Jenis Produk</label>
                             <select class="form-select" id="jenis" name="jenis" required>
                                 <option value="" selected disabled>Pilih Produk</option>
+                                <?php
+                                // Data jenis produk menggunakan array
+                                $jenisProduk = ['Pilih Produk', 'Alat tulis', 'Elektronik', 'Sembako'];
+                                
+                                // Menampilkan option menggunakan perulangan FOR
+                                for ($i = 1; $i < count($jenisProduk); $i++) {
+                                    echo "<option value='" . $jenisProduk[$i] . "'>" . $jenisProduk[$i] . "</option>";
+                                }
+                                ?>
                             </select>
                         </div>
                     </div>
